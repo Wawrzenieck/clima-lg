@@ -27,6 +27,12 @@ Os botões de oscilação, Jet, temporizador e compatibilidade continuam na inte
 
 Em **Compatibilidade**, use o perfil **LG2** para modelos Dual Inverter compatíveis. Se a unidade não responder, tente o **LG clássico** e use os botões de teste. O celular precisa ter emissor infravermelho. Para o desligamento agendado, deixe o celular apontado para o aparelho até o horário programado.
 
+## Guias ilustrados
+
+![Ajustes disponíveis no Clima LG: temperatura, ventilação, oscilação e temporizador](imagens/controles.png)
+
+![Escolha do perfil infravermelho LG2 ou LG clássico e teste do sinal](imagens/compatibilidade.png)
+
 ## Conteúdo do projeto
 
 | Pasta | Conteúdo |
