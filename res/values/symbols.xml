@@ -1,0 +1,1 @@
+<resources><item type="mipmap" name="ic_launcher">@android:drawable/ic_menu_gallery</item><style name="Theme.Clima" parent="@android:style/Theme.Material.NoActionBar"/></resources>
